@@ -17,11 +17,21 @@ Sinh viên Công nghệ Thông tin, Trường ĐH Giao thông Vận tải TP.HCM
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 **Đang học:** Python, Machine Learning, Kotlin / Jetpack Compose
 
 ---
+
+#### Dự án cá nhân
+
+**[CineBook API](https://github.com/Kien0710/cinebook-api)** · ASP.NET Core 8, EF Core, JWT, xUnit, Docker · 12/2026
+API đặt vé xem phim, tự làm từ đầu, lấy ý tưởng từ gần hai năm làm kỹ thuật ở rạp.
+- Chặn bán trùng ghế bằng unique index: 10 request đặt cùng một ghế song song thì đúng 1 thành công, 9 nhận `409 Conflict`
+- Xếp lịch chiếu không chồng giờ, chừa 15 phút dọn phòng giữa hai suất
+- JWT hai vai trò Khách / Admin, giới hạn số lần đăng nhập, Swagger, 13 test tích hợp chạy trên GitHub Actions
 
 #### Dự án nhóm: phần mình làm
 
