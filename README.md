@@ -1,8 +1,8 @@
 ### Lê Hồ Trung Kiên
 
-Sinh viên Công nghệ Thông tin, Trường ĐH Giao thông Vận tải TP.HCM (UTH). Định hướng **Backend Developer** (C# / ASP.NET Core, PHP, SQL). **Đang tìm vị trí thực tập Backend** tại TP. Hồ Chí Minh.
+Sinh viên Công nghệ Thông tin, Trường ĐH Giao thông Vận tải TP.HCM (UTH), GPA 3.2/4, dự kiến tốt nghiệp 06/2027. Định hướng **Backend Developer** (C# / ASP.NET Core, PHP, SQL). **Đang tìm vị trí thực tập Backend** tại TP. Hồ Chí Minh.
 
-*IT student at Ho Chi Minh City University of Transport, focused on backend (C# / ASP.NET Core, PHP, SQL). Open to backend internships in Ho Chi Minh City.*
+*IT student at Ho Chi Minh City University of Transport (GPA 3.2/4, graduating Jun 2027), focused on backend (C# / ASP.NET Core, PHP, SQL). Open to backend internships in Ho Chi Minh City.*
 
 [Portfolio](https://kien0710.github.io) · [CV](https://kien0710.github.io/#/cv) · [LinkedIn](https://www.linkedin.com/in/trung-ki%C3%AAn-l%C3%AA-h%E1%BB%93-541335427/) · kien7708@gmail.com
 
