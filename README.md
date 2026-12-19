@@ -27,7 +27,7 @@ Sinh viên Công nghệ Thông tin, Trường ĐH Giao thông Vận tải TP.HCM
 
 #### Dự án cá nhân
 
-**[CineBook API](https://github.com/Kien0710/cinebook-api)** · ASP.NET Core 8, EF Core, JWT, xUnit, Docker · 12/2026
+**[CineBook API](https://github.com/Kien0710/cinebook-api)** · ASP.NET Core 8, EF Core, JWT, xUnit, Docker · 12/2026 · [Demo online](https://cinebook-api-5a61.onrender.com)
 API đặt vé xem phim, tự làm từ đầu, lấy ý tưởng từ gần hai năm làm kỹ thuật ở rạp.
 - Chặn bán trùng ghế bằng unique index: 10 request đặt cùng một ghế song song thì đúng 1 thành công, 9 nhận `409 Conflict`
 - Xếp lịch chiếu không chồng giờ, chừa 15 phút dọn phòng giữa hai suất
