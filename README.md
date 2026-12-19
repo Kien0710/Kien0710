@@ -6,7 +6,20 @@ Sinh viên Công nghệ Thông tin, Trường ĐH Giao thông Vận tải TP.HCM
 
 [Portfolio](https://kien0710.github.io) · [CV](https://kien0710.github.io/#/cv) · [LinkedIn](https://www.linkedin.com/in/trung-ki%C3%AAn-l%C3%AA-h%E1%BB%93-541335427/) · kien7708@gmail.com
 
-**Công nghệ:** C#, ASP.NET Core MVC, Entity Framework Core, SQL Server · PHP, MySQL, REST API · TypeScript · Git, Postman, Jira
+**Dùng trong dự án**
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Đang học:** Python, Machine Learning, Kotlin / Jetpack Compose
 
 ---
 
