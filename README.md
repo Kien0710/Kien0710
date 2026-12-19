@@ -1,8 +1,8 @@
 ## Xin chào, mình là Kiên 👋
 
-**Lê Hồ Trung Kiên** · Sinh viên Công nghệ Thông tin · định hướng **Backend Developer** · TP. Hồ Chí Minh
+**Lê Hồ Trung Kiên** · Sinh viên Công nghệ Thông tin, Trường ĐH Giao thông Vận tải TP.HCM (UTH) · định hướng **Backend Developer** · TP. Hồ Chí Minh
 
-Mình thích làm cho hệ thống chạy ổn định, từ máy chiếu rạp phim (từng là nhân viên kỹ thuật tại Lotte Cinema) tới API.
+Mình thích làm cho hệ thống chạy ổn định, từ máy chiếu rạp phim (nhân viên kỹ thuật tại Lotte Cinema, 07/2024 – 03/2026) tới API.
 Hiện mình học sâu về backend và đang mở rộng sang Data & AI.
 
 **Stack:** C# · ASP.NET Core · EF Core · PHP · SQL Server · MySQL · TypeScript · Kotlin · Git
